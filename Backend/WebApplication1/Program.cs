@@ -1,6 +1,15 @@
+using EmployeesManager.DataLoaders;
+using EmployeesManager.Models;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+builder.Services.AddSingleton<EmployeesManagement>(provider =>
+{
+    var employees = DataHelper.LoadEmployees("Data/employees.json");
+    return employees != null 
+    ? new EmployeesManagement(employees) 
+    : new EmployeesManagement(new List<Employee>());
+});
 
 builder.Services.AddControllers();
 

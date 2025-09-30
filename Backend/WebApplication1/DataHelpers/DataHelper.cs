@@ -8,10 +8,10 @@ namespace EmployeesManager.DataLoaders
         private static readonly JsonSerializerOptions _options = new()
         {
             WriteIndented = true,
-            PropertyNamingPolicy = JsonNamingPolicy.CamelCase
+            Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping
         };
 
-        public static EmployeesManagement? LoadEmployeesManagement(string filePath)
+        public static List<Employee>? LoadEmployees(string filePath)
         {
             if (!File.Exists(filePath))
                 return null;
@@ -19,7 +19,7 @@ namespace EmployeesManager.DataLoaders
             try
             {
                 var fileText = File.ReadAllText(filePath);
-                return JsonSerializer.Deserialize<EmployeesManagement>(fileText, _options);
+                return JsonSerializer.Deserialize<List<Employee>>(fileText, _options);
             }
             catch (JsonException ex)
             {
@@ -31,9 +31,9 @@ namespace EmployeesManager.DataLoaders
             }
         }
 
-        public static void SaveEmployeesManagement(EmployeesManagement management, string filePath)
+        public static void SaveEmployees(List<Employee> employees, string filePath)
         {
-            var fileText = JsonSerializer.Serialize(management, _options);
+            var fileText = JsonSerializer.Serialize(employees, _options);
             File.WriteAllText(filePath, fileText);
         }
     }

@@ -1,4 +1,5 @@
 ﻿using EmployeesManager.Constans;
+using System.Data;
 
 namespace EmployeesManager.Models
 {
@@ -7,7 +8,6 @@ namespace EmployeesManager.Models
         public List<Employee> Employees { get; private set; } = employees;
 
         public void AddEmployee(Employee employee) => Employees.Add(employee);
-        public void RemoveEmployee(Employee employee) => Employees.Remove(employee);
 
         public Employee? GetEmployeeById(int id)
         {
@@ -17,7 +17,7 @@ namespace EmployeesManager.Models
             return employee;
         }
 
-        public List<Employee> OrderedByParam(OrderParamType param, bool byDescending = true)
+        public List<Employee> OrderedByParam(OrderParamType param, bool byDescending = false)
         {
             var orderedEmpoyees = param switch
             {
@@ -42,5 +42,12 @@ namespace EmployeesManager.Models
             return orderedEmpoyees;
         }
 
+        public Employee? DeleteEmployeeById(int id)
+        {
+            var employee = GetEmployeeById(id);
+            if (employee is null) return null;
+            Employees.Remove(employee);
+            return employee;
+        }
     }
 }
