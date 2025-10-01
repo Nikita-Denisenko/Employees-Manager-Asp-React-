@@ -37,9 +37,23 @@ namespace WebApplication1.Controllers
         [HttpPost]
         public IActionResult AddEmployee([FromBody] Employee employee)
         {
+            if (!ModelState.IsValid)
+                return BadRequest(ModelState);
+
+            if (_employessManagement.Employees.Any(e => e.Id == employee.Id))
+                return Conflict("Сотрудник с таким ID уже существует");
+
             _employessManagement.AddEmployee(employee);
             SaveEmployees(_employessManagement.Employees, "Data/employees.json");
             return Ok("Сотрудник успешно добавлен!");
+        }
+
+        [HttpDelete]
+        public IActionResult ClearEmployees()
+        {
+            _employessManagement.ClearEmployees();
+            SaveEmployees(_employessManagement.Employees, "Data/employees.json");
+            return Ok("Список сотрудников очищен!");
         }
 
         [HttpDelete("{id:int}")]

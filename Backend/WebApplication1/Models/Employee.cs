@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Hosting;
+using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 using System.Xml.Linq;
 
@@ -18,8 +19,15 @@ namespace EmployeesManager.Models
         }
 
         public int Id { get; set; }
+
+        [Required(ErrorMessage = "Имя обязательно")]
+        [StringLength(50, ErrorMessage = "Имя не длиннее 50 символов")]
         public string Name { get; set; } = string.Empty;
+
+        [Required(ErrorMessage = "Должность обязательна")]
         public string Post { get; set; } = string.Empty;
+
+        [Range(1, 1000000, ErrorMessage = "Зарплата от 1 до 1.000.000")]
         public decimal Salary { get; set; }
         public DateTime HiringDateTime { get; set; }
     }

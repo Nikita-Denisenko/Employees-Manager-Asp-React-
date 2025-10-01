@@ -9,6 +9,8 @@ namespace EmployeesManager.Models
 
         public void AddEmployee(Employee employee) => Employees.Add(employee);
 
+        public void ClearEmployees() => Employees.Clear(); 
+
         public Employee? GetEmployeeById(int id)
         {
             var employee = Employees.FirstOrDefault(employee => employee.Id == id);

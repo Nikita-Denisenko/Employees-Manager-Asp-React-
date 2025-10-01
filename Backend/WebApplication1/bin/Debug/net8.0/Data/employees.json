@@ -21,10 +21,17 @@
     "HiringDateTime": "2024-01-08T14:15:00"
   },
   {
-    "Id": 5,
+    "Id": 4,
     "Name": "Екатерина Новикова",
     "Post": "Тестировщик",
     "Salary": 80000,
     "HiringDateTime": "2024-02-01T08:20:00"
+  },
+  {
+    "Id": 5,
+    "Name": "Олег Программистов",
+    "Post": "Full-Stack Developer",
+    "Salary": 150000,
+    "HiringDateTime": "2024-01-16T09:15:00"
   }
 ]

@@ -38,6 +38,16 @@
   },
   {
     "ContainingType": "WebApplication1.Controllers.EmployeesController",
+    "Method": "ClearEmployees",
+    "RelativePath": "api/Employees",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication1.Controllers.EmployeesController",
     "Method": "GetEmployeeById",
     "RelativePath": "api/Employees/{id}",
     "HttpMethod": "GET",

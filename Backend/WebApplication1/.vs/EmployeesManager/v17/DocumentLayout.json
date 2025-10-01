@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "D:\\\u0421# Projects\\EmployeesManager\\Backend\\WebApplication1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|d:\\\u0441# projects\\employeesmanager\\backend\\webapplication1\\data\\employees.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|solutionrelative:data\\employees.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|d:\\\u0441# projects\\employeesmanager\\backend\\webapplication1\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|d:\\\u0441# projects\\employeesmanager\\backend\\webapplication1\\models\\employeesmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|solutionrelative:models\\employeesmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|d:\\\u0441# projects\\employeesmanager\\backend\\webapplication1\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|d:\\\u0441# projects\\employeesmanager\\backend\\webapplication1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|d:\\\u0441# projects\\employeesmanager\\backend\\webapplication1\\data\\employees.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|solutionrelative:data\\employees.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8747CB0B-7833-4B49-95E6-104CBE5922E0}|EmployeesManager.csproj|d:\\\u0441# projects\\employeesmanager\\backend\\webapplication1\\constans\\orderparamtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,18 +62,17 @@
               "RelativeToolTip": "DataHelpers\\DataHelper.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-28T18:44:20.336Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-28T18:44:20.336Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "employees.json",
               "DocumentMoniker": "D:\\\u0421# Projects\\EmployeesManager\\Backend\\WebApplication1\\Data\\employees.json",
               "RelativeDocumentMoniker": "Data\\employees.json",
               "ToolTip": "D:\\\u0421# Projects\\EmployeesManager\\Backend\\WebApplication1\\Data\\employees.json",
               "RelativeToolTip": "Data\\employees.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwCQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-09-28T18:42:11.129Z",
               "EditorCaption": ""
@@ -99,33 +98,33 @@
               "RelativeDocumentMoniker": "Models\\EmployeesManagement.cs",
               "ToolTip": "D:\\\u0421# Projects\\EmployeesManager\\Backend\\WebApplication1\\Models\\EmployeesManagement.cs",
               "RelativeToolTip": "Models\\EmployeesManagement.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAiwDMAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-28T13:41:13.537Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Employee.cs",
               "DocumentMoniker": "D:\\\u0421# Projects\\EmployeesManager\\Backend\\WebApplication1\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "Models\\Employee.cs",
               "ToolTip": "D:\\\u0421# Projects\\EmployeesManager\\Backend\\WebApplication1\\Models\\Employee.cs",
               "RelativeToolTip": "Models\\Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-28T13:29:31.241Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "EmployeesController.cs",
               "DocumentMoniker": "D:\\\u0421# Projects\\EmployeesManager\\Backend\\WebApplication1\\Controllers\\EmployeesController.cs",
               "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
               "ToolTip": "D:\\\u0421# Projects\\EmployeesManager\\Backend\\WebApplication1\\Controllers\\EmployeesController.cs",
               "RelativeToolTip": "Controllers\\EmployeesController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-28T13:25:13.993Z",
               "EditorCaption": ""
@@ -140,8 +139,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-28T13:23:18.177Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-28T13:23:18.177Z"
             },
             {
               "$type": "Document",
@@ -153,8 +151,7 @@
               "RelativeToolTip": "Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-30T12:42:47.443Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-30T12:42:47.443Z"
             }
           ]
         }
