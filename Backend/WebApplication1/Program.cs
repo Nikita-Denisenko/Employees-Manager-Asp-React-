@@ -11,11 +11,22 @@ builder.Services.AddSingleton<EmployeesManagement>(provider =>
     : new EmployeesManagement(new List<Employee>());
 });
 
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowReactApp", policy =>
+    {
+        policy.WithOrigins("http://localhost:5173") 
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
+
 builder.Services.AddControllers();
 
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
+app.UseCors("AllowReactApp");
 
 app.UseAuthorization();
 

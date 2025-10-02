@@ -28,3 +28,33 @@ D:\С# Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\refint
 D:\С# Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.pdb
 D:\С# Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.genruntimeconfig.cache
 D:\С# Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\ref\EmployeesManager.dll
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\appsettings.Development.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\appsettings.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\EmployeesManager.staticwebassets.endpoints.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\Data\employees.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\EmployeesManager.exe
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\EmployeesManager.deps.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\EmployeesManager.runtimeconfig.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\EmployeesManager.dll
+D:\Projects\EmployeesManager\Backend\WebApplication1\bin\Debug\net8.0\EmployeesManager.pdb
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.AssemblyInfoInputs.cache
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.AssemblyInfo.cs
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.csproj.CoreCompileInputs.cache
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.MvcApplicationPartsAssemblyInfo.cache
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.sourcelink.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\scopedcss\bundle\EmployeesManager.styles.css
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\staticwebassets.build.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\staticwebassets.development.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.dll
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\refint\EmployeesManager.dll
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.pdb
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\EmployeesManager.genruntimeconfig.cache
+D:\Projects\EmployeesManager\Backend\WebApplication1\obj\Debug\net8.0\ref\EmployeesManager.dll

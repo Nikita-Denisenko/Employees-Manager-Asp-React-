@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\С# Projects\\EmployeesManager\\Backend\\WebApplication1\\EmployeesManager.csproj": {}
+    "D:\\Projects\\EmployeesManager\\Backend\\WebApplication1\\EmployeesManager.csproj": {}
   },
   "projects": {
-    "D:\\С# Projects\\EmployeesManager\\Backend\\WebApplication1\\EmployeesManager.csproj": {
+    "D:\\Projects\\EmployeesManager\\Backend\\WebApplication1\\EmployeesManager.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\С# Projects\\EmployeesManager\\Backend\\WebApplication1\\EmployeesManager.csproj",
+        "projectUniqueName": "D:\\Projects\\EmployeesManager\\Backend\\WebApplication1\\EmployeesManager.csproj",
         "projectName": "EmployeesManager",
-        "projectPath": "D:\\С# Projects\\EmployeesManager\\Backend\\WebApplication1\\EmployeesManager.csproj",
+        "projectPath": "D:\\Projects\\EmployeesManager\\Backend\\WebApplication1\\EmployeesManager.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\С# Projects\\EmployeesManager\\Backend\\WebApplication1\\obj\\",
+        "outputPath": "D:\\Projects\\EmployeesManager\\Backend\\WebApplication1\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

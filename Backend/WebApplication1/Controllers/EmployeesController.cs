@@ -9,59 +9,79 @@ namespace WebApplication1.Controllers
     [ApiController]
     public class EmployeesController : ControllerBase
     {
-        private readonly EmployeesManagement _employessManagement;
+        private readonly EmployeesManagement _employeesManagement;
 
         public EmployeesController(EmployeesManagement management)
         {
-            _employessManagement = management;
+            _employeesManagement = management;
         }
 
         [HttpGet]
-        public IActionResult GetEmployees
-        (
-            [FromQuery] OrderParamType orderParam = OrderParamType.Name,
-            [FromQuery] bool byDescending = false
-        )
+        public IActionResult GetEmployees([FromQuery] OrderParamType orderParam = OrderParamType.Name, [FromQuery] bool byDescending = false)
         {
-            var employees = _employessManagement.OrderedByParam(orderParam, byDescending);
+            var employees = _employeesManagement.OrderedByParam(orderParam, byDescending);
             return Ok(employees);
         }
 
         [HttpGet("{id:int}")]
         public IActionResult GetEmployeeById(int id)
         {
-            var employee = _employessManagement.GetEmployeeById(id);
-            return employee != null ? Ok(employee) : NotFound();
+            var employee = _employeesManagement.GetEmployeeById(id);
+
+            if (employee == null)
+                return NotFound(new { error = "Сотрудник не найден" });
+
+            return Ok(employee);
         }
 
         [HttpPost]
         public IActionResult AddEmployee([FromBody] Employee employee)
         {
+            Console.WriteLine($" POST /api/employees ВЫЗВАН!");
+            Console.WriteLine($" Полученные данные: {System.Text.Json.JsonSerializer.Serialize(employee)}");
+
             if (!ModelState.IsValid)
-                return BadRequest(ModelState);
+            {
+                Console.WriteLine($" ModelState ошибки:");
+                foreach (var error in ModelState.Values.SelectMany(v => v.Errors))
+                {
+                    Console.WriteLine($"   - {error.ErrorMessage}");
+                }
+                return BadRequest(new { error = "Невалидные данные сотрудника", details = ModelState });
+            }
 
-            if (_employessManagement.Employees.Any(e => e.Id == employee.Id))
-                return Conflict("Сотрудник с таким ID уже существует");
+            Console.WriteLine($" Данные валидны! Добавляем сотрудника...");
 
-            _employessManagement.AddEmployee(employee);
-            SaveEmployees(_employessManagement.Employees, "Data/employees.json");
-            return Ok("Сотрудник успешно добавлен!");
-        }
+            _employeesManagement.AddEmployee(employee);
+            SaveEmployees(_employeesManagement.Employees, "Data/employees.json");
 
-        [HttpDelete]
-        public IActionResult ClearEmployees()
-        {
-            _employessManagement.ClearEmployees();
-            SaveEmployees(_employessManagement.Employees, "Data/employees.json");
-            return Ok("Список сотрудников очищен!");
+            return Ok(new
+            {
+                message = "Сотрудник успешно добавлен!",
+                employee = employee
+            });
         }
 
         [HttpDelete("{id:int}")]
         public IActionResult DeleteEmployeeById(int id)
         {
-            var deletedUser = _employessManagement.DeleteEmployeeById(id);
-            SaveEmployees(_employessManagement.Employees, "Data/employees.json");
-            return deletedUser != null ? Ok($"Сотрудник {deletedUser.Name} успешно был удалён.") : NotFound("Не удалось удалить сотрудника");
+            var deletedEmployee = _employeesManagement.DeleteEmployeeById(id);
+            SaveEmployees(_employeesManagement.Employees, "Data/employees.json");
+
+            return Ok(new
+            {
+                message = "Сотрудник успешно удалён!",
+                deletedEmployee = deletedEmployee
+            });
+        }
+
+        [HttpDelete]
+        public IActionResult ClearEmployees()
+        {
+            _employeesManagement.ClearEmployees();
+            SaveEmployees(_employeesManagement.Employees, "Data/employees.json");
+
+            return Ok(new { message = "Все сотрудники удалены!" });
         }
     }
 }
