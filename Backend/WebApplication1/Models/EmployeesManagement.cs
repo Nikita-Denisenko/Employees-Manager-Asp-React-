@@ -11,6 +11,19 @@ namespace EmployeesManager.Models
 
         public void ClearEmployees() => Employees.Clear(); 
 
+        public void UpdateEmployee(int id, Employee updatedEmployee)
+        {
+            var employee = GetEmployeeById(id);
+            if (employee != null)
+            {
+                employee.Id = updatedEmployee.Id;
+                employee.Name = updatedEmployee.Name;
+                employee.Post = updatedEmployee.Post;
+                employee.Salary = updatedEmployee.Salary;
+                employee.HiringDateTime = updatedEmployee.HiringDateTime;
+            }
+        }
+
         public Employee? GetEmployeeById(int id)
         {
             var employee = Employees.FirstOrDefault(employee => employee.Id == id);

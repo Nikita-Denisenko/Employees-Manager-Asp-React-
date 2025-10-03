@@ -5,36 +5,43 @@ function Menu({
   searchTerm, 
   onSearchChange, 
   onAddClick,
-  onSortChange
+  onSortChange,
+  onClearAllClick
 }) {
   const [showSort, setShowSort] = useState(false)
+  const [showClearConfirm, setShowClearConfirm] = useState(false)
   const [sortConfig, setSortConfig] = useState({
     criteria: 'Name',
     descending: false
   })
   
   const sortRef = useRef(null)
+  const clearRef = useRef(null)
 
-  // Закрытие модалки при клике мимо
   useEffect(() => {
     function handleClickOutside(event) {
       if (sortRef.current && !sortRef.current.contains(event.target)) {
         setShowSort(false)
       }
+      if (clearRef.current && !clearRef.current.contains(event.target)) {
+        setShowClearConfirm(false)
+      }
     }
 
-    if (showSort) {
-      document.addEventListener('mousedown', handleClickOutside)
-    }
-    
+    document.addEventListener('mousedown', handleClickOutside)
     return () => {
       document.removeEventListener('mousedown', handleClickOutside)
     }
-  }, [showSort])
+  }, [])
 
   const handleSortApply = () => {
     onSortChange(sortConfig)
     setShowSort(false)
+  }
+
+  const handleClearAll = () => {
+    onClearAllClick()
+    setShowClearConfirm(false)
   }
 
   return (
@@ -106,6 +113,32 @@ function Menu({
                   Применить
                 </button>
                 <button className="btn btn-secondary btn-small" onClick={() => setShowSort(false)}>
+                  Отмена
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
+
+        <div className="clear-container" ref={clearRef}>
+          <button 
+            className="btn btn-danger" 
+            onClick={() => setShowClearConfirm(!showClearConfirm)}
+          >
+            🗑️ Удалить всех
+          </button>
+          
+          {showClearConfirm && (
+            <div className="clear-confirm">
+              <h4>⚠️ Внимание!</h4>
+              <p>Вы точно хотите удалить всех сотрудников?</p>
+              <p>Это действие нельзя отменить!</p>
+              
+              <div className="clear-buttons">
+                <button className="btn btn-danger btn-small" onClick={handleClearAll}>
+                  Да, удалить всех
+                </button>
+                <button className="btn btn-secondary btn-small" onClick={() => setShowClearConfirm(false)}>
                   Отмена
                 </button>
               </div>

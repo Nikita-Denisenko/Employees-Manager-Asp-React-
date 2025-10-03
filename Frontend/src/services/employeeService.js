@@ -47,8 +47,41 @@ export const employeeService = {
     }
   },
 
+  async updateEmployee(id, employee) {
+    try {
+      const response = await fetch(`${API_URL}/${id}`, {
+        method: 'PUT',
+        headers: { 
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(employee)
+      })
+
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`)
+      }
+      
+      return await response.json()
+    } catch (error) {
+      console.error('Ошибка обновления сотрудника:', error)
+      throw error
+    }
+  },
+
   async deleteEmployee(id) {
     const response = await fetch(`${API_URL}/${id}`, {
+      method: 'DELETE'
+    })
+    
+    try {
+      return await response.json()
+    } catch {
+      return await response.text()
+    }
+  },
+
+  async clearEmployees() {
+    const response = await fetch(API_URL, {
       method: 'DELETE'
     })
     

@@ -2,9 +2,9 @@
   {
     "Id": 5,
     "Name": "Олег Программистов",
-    "Post": "Full-Stack Developer",
+    "Post": "Developer",
     "Salary": 150000,
-    "HiringDateTime": "2024-01-16T09:15:00"
+    "HiringDateTime": "2024-01-16T00:00:00Z"
   },
   {
     "Id": 9,
@@ -19,5 +19,12 @@
     "Post": "Программист",
     "Salary": 150000,
     "HiringDateTime": "2025-10-02T00:00:00Z"
+  },
+  {
+    "Id": 1759484334,
+    "Name": "Дарья Борисова",
+    "Post": "Тимлид",
+    "Salary": 77000,
+    "HiringDateTime": "2025-10-03T00:00:00Z"
   }
 ]

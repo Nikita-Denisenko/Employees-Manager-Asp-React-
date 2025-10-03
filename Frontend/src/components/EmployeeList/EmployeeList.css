@@ -4,7 +4,6 @@
   margin: 0 auto;
 }
 
-/* Карточка сотрудника */
 .employee-card {
   display: flex;
   align-items: center;
@@ -22,7 +21,6 @@
   transform: translateY(-2px);
 }
 
-/* Аватар */
 .employee-avatar {
   width: 50px;
   height: 50px;
@@ -37,7 +35,6 @@
   flex-shrink: 0;
 }
 
-/* Информация */
 .employee-info {
   flex: 1;
 }
@@ -60,15 +57,12 @@
   font-weight: bold;
 }
 
-.employee-email,
-.employee-department,
 .employee-date {
   margin: 3px 0;
   color: #95a5a6;
   font-size: 14px;
 }
 
-/* Кнопки действий */
 .employee-actions {
   display: flex;
   gap: 8px;
@@ -103,7 +97,6 @@
   background: #c0392b;
 }
 
-/* Состояние пустого списка */
 .empty-state {
   text-align: center;
   padding: 60px 20px;

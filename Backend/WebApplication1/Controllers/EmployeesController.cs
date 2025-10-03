@@ -62,6 +62,18 @@ namespace WebApplication1.Controllers
             });
         }
 
+        [HttpPut("{id:int}")]
+        public IActionResult UpdateEmployee(int id, [FromBody] Employee updatedEmployee)
+        {
+            if (id != updatedEmployee.Id)
+                return BadRequest("ID в пути и теле не совпадают");
+
+            _employeesManagement.UpdateEmployee(id, updatedEmployee);
+            SaveEmployees(_employeesManagement.Employees, "Data/employees.json");
+
+            return Ok(new { message = "Сотрудник обновлен" });
+        }
+
         [HttpDelete("{id:int}")]
         public IActionResult DeleteEmployeeById(int id)
         {

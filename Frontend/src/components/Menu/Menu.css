@@ -51,10 +51,27 @@
   color: white;
 }
 
+.btn-primary:hover {
+  background: #2980b9;
+}
+
 .btn-secondary {
   background: #f8f9fa;
   color: #2c3e50;
   border: 1px solid #dee2e6;
+}
+
+.btn-secondary:hover {
+  background: #e9ecef;
+}
+
+.btn-danger {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #c0392b;
 }
 
 .btn-small {
@@ -64,6 +81,7 @@
 
 .sort-container {
   position: relative;
+  display: inline-block;
 }
 
 .sort-dropdown {
@@ -78,11 +96,13 @@
   z-index: 1000;
   margin-top: 5px;
   min-width: 200px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
 .sort-dropdown h4 {
   margin: 0 0 10px 0;
   font-size: 14px;
+  color: #2c3e50;
 }
 
 .sort-option {
@@ -91,6 +111,11 @@
   gap: 8px;
   margin-bottom: 8px;
   cursor: pointer;
+  font-size: 14px;
+}
+
+.sort-option input {
+  margin: 0;
 }
 
 .sort-direction {
@@ -104,10 +129,48 @@
   align-items: center;
   gap: 8px;
   cursor: pointer;
+  font-size: 14px;
 }
 
 .sort-buttons {
   display: flex;
   gap: 8px;
   margin-top: 10px;
+}
+
+.clear-container {
+  position: relative;
+  display: inline-block;
+}
+
+.clear-confirm {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+  z-index: 1000;
+  margin-top: 5px;
+  min-width: 250px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.clear-confirm h4 {
+  margin: 0 0 10px 0;
+  color: #e74c3c;
+  font-size: 14px;
+}
+
+.clear-confirm p {
+  margin: 5px 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.clear-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
 }

@@ -1,6 +1,6 @@
 import './EmployeeList.css'
 
-function EmployeeList({ employees = [], searchTerm, onDeleteEmployee }) {
+function EmployeeList({ employees = [], searchTerm, onDeleteEmployee, onEditEmployee }) {
   
   const filteredEmployees = employees.filter(employee =>
     employee.name.toLowerCase().includes(searchTerm.toLowerCase())
@@ -26,7 +26,7 @@ function EmployeeList({ employees = [], searchTerm, onDeleteEmployee }) {
           </div>
           <div className="employee-info">
             <h3 className="employee-name">{employee.name}</h3>
-            <p className="employee-position">{employee.post}</p> {/* 👈 post вместо position */}
+            <p className="employee-position">{employee.post}</p>
             <p className="employee-salary">💰 ${employee.salary}</p>
             {employee.hiringDateTime && (
               <p className="employee-date">
@@ -35,7 +35,12 @@ function EmployeeList({ employees = [], searchTerm, onDeleteEmployee }) {
             )}
           </div>
           <div className="employee-actions">
-            <button className="btn-edit">✏️</button>
+            <button 
+              className="btn-edit"
+              onClick={() => onEditEmployee(employee)}
+            >
+              ✏️
+            </button>
             <button 
               className="btn-delete"
               onClick={() => onDeleteEmployee(employee.id)}
